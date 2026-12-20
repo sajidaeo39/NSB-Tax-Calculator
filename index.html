@@ -281,11 +281,11 @@ footer{padding:8px 0!important;margin-top:10px!important}
 .disclaimer-title{margin-bottom:4px!important;font-size:14px!important}
 </style>
 <h1 style="margin:0;color:#fff">Free NSB Tax Calculator</h1>
-<div class="mt-1"><span class="version-pill">Version 3.0</span><span class="version-pill" style="margin-top:4px;background:rgba(255,255,255,.15);color:#fff">Tax Year 2025 (2025–26)</span></div><div class="tagline">For Punjab Government Schools (NSB)</div>
+<div class="mt-1"><span class="version-pill">Version 3.1</span><span class="version-pill" style="margin-top:4px;background:rgba(255,255,255,.15);color:#fff">Tax Year 2027 (2026–27)</span></div><div class="tagline">For Punjab Government Schools (NSB)</div>
 <div style="color:#fff;margin:2px 0 4px">Developed by <b>M. Sajid (AEO)</b></div>
 <a class="yt-btn" href="https://www.youtube.com/@SajidEducationalhelper" target="_blank">▶ Sajid The Educational Helper</a>
 </div><div class="alert alert-warning alert-dismissible fade show sticky-disclaimer d-flex justify-content-between align-items-center py-2 px-3 mb-1" role="alert">
-<div><span>⚠️</span> <small><b>Disclaimer:</b> This calculator is for <b>Non-Filer vendors</b>. Verify the latest FBR withholding tax rates before processing payments.</small></div>
+<div><span>⚠️</span> <small><b>Disclaimer:</b> This calculator is for <b>Non-Filer vendors</b> and uses NSB practice rates: Income Tax 10%, Sales Tax withholding 20%, Service Tax 20%. FBR statutory withholding rates for Tax Year 2027 (2026–27) vary by vendor type (e.g. goods 10% company / 11% individual non-filer; contracts 15% / 16%). Verify the latest FBR/PRA rates and department instructions before processing payments.</small></div>
 <div><button class="btn-close" data-bs-dismiss="alert" type="button"></button></div>
 </div><div class="upload-box">
 <div class="row g-3">
@@ -743,6 +743,7 @@ const summary=[
 ["Total Records",document.getElementById("totalRecords").innerHTML],
 ["Gross Amount",document.getElementById("grossAmount").innerHTML],
 ["Income Tax",document.getElementById("incomeTotal").innerHTML],
+["Sales Tax",document.getElementById("salesTotal").innerHTML],
 ["Service Tax",document.getElementById("serviceTotal").innerHTML],
 ["Total Tax",document.getElementById("taxTotal").innerHTML]
 ];
